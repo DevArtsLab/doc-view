@@ -4,6 +4,9 @@
   "private": true,
   "description": "Markdown docs viewer for train/ content behind Cloudflare Access on train.devartslab.com",
   "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "scripts": {
     "sync": "node scripts/sync.mjs",
     "dev": "node scripts/sync.mjs && wrangler dev",
