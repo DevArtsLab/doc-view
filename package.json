@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Markdown docs viewer for train/ content behind Cloudflare Access on train.devartslab.com",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.19.0"
   },
